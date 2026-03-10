@@ -1,0 +1,17 @@
+.box{
+    border: dotted 4px black;
+    height: 200px;
+    width: 200px;
+    background-color: blueviolet;
+    font-size: 40px;
+}
+
+body{
+    display: flex;
+    flex-wrap: wrap;
+    
+    justify-content: space-evenly;
+    align-content: space-evenly;
+    flex-shrink: 1; 
+    min-height: 100vh;
+}   
